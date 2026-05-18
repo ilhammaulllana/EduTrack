@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>EduTrack - New Learning Log</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Config -->
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "tertiary-fixed": "#dee2ed",
+                      "secondary-container": "#006df8",
+                      "on-tertiary-fixed": "#171c23",
+                      "secondary-fixed-dim": "#b0c6ff",
+                      "on-secondary": "#ffffff",
+                      "tertiary-fixed-dim": "#c2c6d1",
+                      "primary-fixed-dim": "#c0c1ff",
+                      "on-primary-fixed-variant": "#373a9b",
+                      "on-background": "#0b1c30",
+                      "outline-variant": "#c7c5d4",
+                      "on-primary-fixed": "#04006d",
+                      "error": "#ba1a1a",
+                      "surface-tint": "#4f54b4",
+                      "surface-container": "#e5eeff",
+                      "on-tertiary-fixed-variant": "#424750",
+                      "on-error-container": "#93000a",
+                      "on-primary-container": "#9da1ff",
+                      "background": "#f8f9ff",
+                      "on-tertiary-container": "#a6aab4",
+                      "on-secondary-fixed": "#001945",
+                      "primary-fixed": "#e1e0ff",
+                      "surface-bright": "#f8f9ff",
+                      "primary-container": "#2e3192",
+                      "on-error": "#ffffff",
+                      "surface-container-lowest": "#ffffff",
+                      "inverse-primary": "#c0c1ff",
+                      "surface-container-highest": "#d3e4fe",
+                      "on-secondary-fixed-variant": "#00429c",
+                      "tertiary-container": "#3a3f47",
+                      "on-tertiary": "#ffffff",
+                      "secondary-fixed": "#d9e2ff",
+                      "on-primary": "#ffffff",
+                      "surface-container-high": "#dce9ff",
+                      "surface-container-low": "#eff4ff",
+                      "inverse-surface": "#213145",
+                      "error-container": "#ffdad6",
+                      "tertiary": "#242931",
+                      "primary": "#15157d",
+                      "inverse-on-surface": "#eaf1ff",
+                      "surface-dim": "#cbdbf5",
+                      "secondary": "#0056c6",
+                      "on-secondary-container": "#fefcff",
+                      "outline": "#777683",
+                      "surface-variant": "#d3e4fe",
+                      "on-surface-variant": "#464652",
+                      "on-surface": "#0b1c30",
+                      "surface": "#f8f9ff"
+              },
+              "borderRadius": {
+                      "DEFAULT": "1rem",
+                      "lg": "2rem",
+                      "xl": "3rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "base": "8px",
+                      "margin-mobile": "20px",
+                      "md": "24px",
+                      "xs": "4px",
+                      "lg": "32px",
+                      "xl": "48px",
+                      "gutter-mobile": "16px",
+                      "sm": "12px"
+              },
+              "fontFamily": {
+                      "headline-lg": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "body-sm": [
+                              "Inter"
+                      ],
+                      "body-lg": [
+                              "Inter"
+                      ],
+                      "label-sm": [
+                              "Inter"
+                      ],
+                      "label-md": [
+                              "Inter"
+                      ],
+                      "headline-md": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "headline-xl": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "body-md": [
+                              "Inter"
+                      ]
+              },
+              "fontSize": {
+                      "headline-lg": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "body-sm": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "label-sm": [
+                              "12px",
+                              {
+                                      "lineHeight": "16px",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "label-md": [
+                              "14px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-md": [
+                              "20px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-xl": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "400"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+    </script>
+<style>
+        /* Utility for Material Symbols to handle filled state easily */
+        .material-symbols-outlined[data-weight="fill"] {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md antialiased min-h-screen flex flex-col">
+<!-- TopAppBar -->
+<header class="w-full top-0 sticky bg-background flex justify-between items-center px-margin-mobile py-sm z-40">
+<!-- Leading: Avatar -->
+<div class="w-10 h-10 rounded-full overflow-hidden bg-surface-container-high border-2 border-transparent hover:border-secondary transition-colors cursor-pointer shrink-0">
+<img alt="User profile photo" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAK4CvfT6rvqxehDmkuzyIP9YQA9Yfe5KqHOuV7dVvaNZgvo7jT8DcoSyiy6x7QOM0Yu44qCGqrZaDZR-ockMT9tGUKFMU1KZtJbfSpkNMemx1C9gcguSH1W3GFwdut7xtSopTiRMUI7L-uy24PqevxTqpBDBPruroA9dMnWfG5AXp_JE6e-7_RVZhyhZBORgocapwiwvSgs-FkIlh0I2PWBhDPG8SJCtwXoAuyJkgTGW91lC_P0NA5ewQBid-4dO3xraWad49MaCQ"/>
+</div>
+<!-- Headline/Brand Logo -->
+<div class="font-headline-lg text-headline-lg font-bold text-primary flex-grow text-center flex items-center justify-center gap-xs">
+<span class="material-symbols-outlined text-[28px]" data-weight="fill">school</span>
+            EduTrack
+        </div>
+<!-- Desktop Navigation Cluster (Hidden on Mobile) -->
+<nav class="hidden md:flex items-center gap-lg mr-lg">
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary hover:bg-surface-container-low transition-colors px-4 py-2 rounded-full" href="#">Home</a>
+<a class="font-label-md text-label-md text-primary font-bold bg-secondary-container/10 px-4 py-2 rounded-full" href="#">Log</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary hover:bg-surface-container-low transition-colors px-4 py-2 rounded-full" href="#">History</a>
+</nav>
+<!-- Trailing: Icon -->
+<button class="w-10 h-10 flex items-center justify-center rounded-full text-on-surface-variant hover:bg-surface-container-low transition-colors active:scale-95 duration-200 shrink-0">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+</button>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow pb-32 md:pb-xl px-margin-mobile pt-lg w-full max-w-4xl mx-auto">
+<!-- Page Header -->
+<div class="mb-lg flex flex-col gap-xs">
+<h1 class="font-headline-xl text-headline-xl text-on-background">Log Your Learning</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Capture today's insights to maintain your momentum.</p>
+</div>
+<!-- Learning Log Form Card (Bento/Glassmorphism inspired clean container) -->
+<div class="bg-surface-container-lowest rounded-2xl p-md md:p-[32px] shadow-[0_4px_20px_0_rgba(11,28,48,0.05)] border-l-[4px] border-l-secondary relative overflow-hidden">
+<!-- Subtle background decoration for high-end feel -->
+<div class="absolute -top-20 -right-20 w-64 h-64 bg-surface-container rounded-full blur-3xl opacity-50 pointer-events-none"></div>
+<form action="#" class="flex flex-col gap-lg relative z-10" method="POST">
+<!-- Input: Subject/Topic -->
+<div class="flex flex-col gap-base">
+<label class="font-label-md text-label-md text-on-background" for="topic">What did you learn today?</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-on-surface-variant">book</span>
+<input class="w-full bg-[#F1F5F9] text-on-background font-body-md text-body-md rounded-xl pl-12 pr-4 py-3 border-2 border-transparent focus:border-secondary focus:bg-surface-container-lowest transition-all outline-none placeholder:text-on-surface-variant/60 shadow-sm" id="topic" name="topic" placeholder="e.g., Fundamental Flutter" type="text"/>
+</div>
+</div>
+<!-- Input: Key Takeaways -->
+<div class="flex flex-col gap-base">
+<label class="font-label-md text-label-md text-on-background" for="takeaways">Key Takeaways</label>
+<textarea class="w-full bg-[#F1F5F9] text-on-background font-body-md text-body-md rounded-xl px-4 py-3 border-2 border-transparent focus:border-secondary focus:bg-surface-container-lowest transition-all outline-none resize-y placeholder:text-on-surface-variant/60 shadow-sm" id="takeaways" name="takeaways" placeholder="Summarize the main concepts or 'aha!' moments..." rows="4"></textarea>
+</div>
+<!-- Input: Duration & Optional Tags Row -->
+<div class="flex flex-col md:flex-row gap-lg">
+<!-- Duration -->
+<div class="flex flex-col gap-base flex-1">
+<label class="font-label-md text-label-md text-on-background" for="duration">Duration</label>
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-4 text-on-surface-variant">timer</span>
+<input class="w-full bg-[#F1F5F9] text-on-background font-body-md text-body-md rounded-xl pl-12 pr-4 py-3 border-2 border-transparent focus:border-secondary focus:bg-surface-container-lowest transition-all outline-none placeholder:text-on-surface-variant/60 shadow-sm" id="duration" name="duration" placeholder="e.g., 45 mins" type="text"/>
+</div>
+</div>
+<!-- Visual Chips for Categories (Demonstrating style guide) -->
+<div class="flex flex-col gap-base flex-1">
+<label class="font-label-md text-label-md text-on-background">Category Focus</label>
+<div class="flex flex-wrap gap-xs pt-1">
+<span class="bg-primary/10 text-primary font-label-sm text-label-sm px-3 py-1 rounded-full cursor-pointer hover:bg-primary/20 transition-colors">Technology</span>
+<span class="bg-secondary/10 text-secondary font-label-sm text-label-sm px-3 py-1 rounded-full cursor-pointer hover:bg-secondary/20 transition-colors">Design</span>
+<span class="bg-outline-variant/30 text-on-surface-variant font-label-sm text-label-sm px-3 py-1 rounded-full cursor-pointer hover:bg-outline-variant/50 transition-colors flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">add</span> Add
+                            </span>
+</div>
+</div>
+</div>
+<!-- Spacer -->
+<div class="h-4"></div>
+<!-- Action: AI Challenge Button -->
+<button class="w-full md:w-auto self-end flex items-center justify-center gap-2 bg-gradient-to-r from-primary to-secondary text-on-primary rounded-full py-3 px-8 font-label-md text-label-md shadow-[0_0_16px_rgba(0,109,248,0.4)] hover:shadow-[0_0_24px_rgba(0,109,248,0.6)] transition-all active:scale-[0.98] group relative overflow-hidden" type="submit">
+<div class="absolute inset-0 bg-white/20 translate-y-full group-hover:translate-y-0 transition-transform duration-300 ease-in-out"></div>
+<span class="material-symbols-outlined relative z-10" data-weight="fill">auto_awesome</span>
+<span class="relative z-10">Save and Get Challenge</span>
+</button>
+</form>
+</div>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 w-full rounded-t-2xl z-50 bg-surface-container-lowest shadow-[0_-4px_20px_0_rgba(11,28,48,0.05)] flex justify-around items-center px-4 py-3 pb-6">
+<!-- Home (Inactive) -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-high transition-all active:scale-90 duration-150 p-2 rounded-xl gap-1 w-16" href="#">
+<span class="material-symbols-outlined text-[24px]" data-icon="home">home</span>
+<span class="font-label-sm text-label-sm">Home</span>
+</a>
+<!-- Log (Active - Highlighted based on logic) -->
+<a class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-2xl px-4 py-2 transition-all active:scale-90 duration-150 gap-1 w-20" href="#">
+<span class="material-symbols-outlined text-[24px]" data-icon="edit_note" data-weight="fill">edit_note</span>
+<span class="font-label-sm text-label-sm font-bold">Log</span>
+</a>
+<!-- History (Inactive) -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-high transition-all active:scale-90 duration-150 p-2 rounded-xl gap-1 w-16" href="#">
+<span class="material-symbols-outlined text-[24px]" data-icon="history">history</span>
+<span class="font-label-sm text-label-sm">History</span>
+</a>
+</nav>
+</body></html>

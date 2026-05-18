@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Learning History - EduTrack</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary-fixed": "#dee2ed",
+                        "secondary-container": "#006df8",
+                        "on-tertiary-fixed": "#171c23",
+                        "secondary-fixed-dim": "#b0c6ff",
+                        "on-secondary": "#ffffff",
+                        "tertiary-fixed-dim": "#c2c6d1",
+                        "primary-fixed-dim": "#c0c1ff",
+                        "on-primary-fixed-variant": "#373a9b",
+                        "on-background": "#0b1c30",
+                        "outline-variant": "#c7c5d4",
+                        "on-primary-fixed": "#04006d",
+                        "error": "#ba1a1a",
+                        "surface-tint": "#4f54b4",
+                        "surface-container": "#e5eeff",
+                        "on-tertiary-fixed-variant": "#424750",
+                        "on-error-container": "#93000a",
+                        "on-primary-container": "#9da1ff",
+                        "background": "#f8f9ff",
+                        "on-tertiary-container": "#a6aab4",
+                        "on-secondary-fixed": "#001945",
+                        "primary-fixed": "#e1e0ff",
+                        "surface-bright": "#f8f9ff",
+                        "primary-container": "#2e3192",
+                        "on-error": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "inverse-primary": "#c0c1ff",
+                        "surface-container-highest": "#d3e4fe",
+                        "on-secondary-fixed-variant": "#00429c",
+                        "tertiary-container": "#3a3f47",
+                        "on-tertiary": "#ffffff",
+                        "secondary-fixed": "#d9e2ff",
+                        "on-primary": "#ffffff",
+                        "surface-container-high": "#dce9ff",
+                        "surface-container-low": "#eff4ff",
+                        "inverse-surface": "#213145",
+                        "error-container": "#ffdad6",
+                        "tertiary": "#242931",
+                        "primary": "#15157d",
+                        "inverse-on-surface": "#eaf1ff",
+                        "surface-dim": "#cbdbf5",
+                        "secondary": "#0056c6",
+                        "on-secondary-container": "#fefcff",
+                        "outline": "#777683",
+                        "surface-variant": "#d3e4fe",
+                        "on-surface-variant": "#464652",
+                        "on-surface": "#0b1c30",
+                        "surface": "#f8f9ff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "base": "8px",
+                        "margin-mobile": "20px",
+                        "md": "24px",
+                        "xs": "4px",
+                        "lg": "32px",
+                        "xl": "48px",
+                        "gutter-mobile": "16px",
+                        "sm": "12px"
+                    },
+                    "fontFamily": {
+                        "headline-lg": ["Plus Jakarta Sans"],
+                        "body-sm": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "label-sm": ["Inter"],
+                        "label-md": ["Inter"],
+                        "headline-md": ["Plus Jakarta Sans"],
+                        "headline-xl": ["Plus Jakarta Sans"],
+                        "body-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-lg": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+                        "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "label-sm": ["12px", { "lineHeight": "16px", "fontWeight": "500" }],
+                        "label-md": ["14px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "headline-md": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "headline-xl": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface antialiased min-h-screen">
+<!-- TopAppBar -->
+<header class="bg-background dark:bg-background w-full top-0 sticky z-40 transition-colors">
+<div class="flex justify-between items-center px-margin-mobile py-sm w-full max-w-7xl mx-auto">
+<!-- Leading Avatar -->
+<button class="w-10 h-10 rounded-full overflow-hidden focus:outline-none focus:ring-2 focus:ring-secondary transition-all active:scale-95 duration-200">
+<img alt="User Profile" class="w-full h-full object-cover" data-alt="A close-up studio portrait of a young professional in a light, modern setting. The lighting is soft and even, typical of a high-end consumer tech brand avatar. The subject is looking slightly off-camera with a neutral, pleasant expression." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCUr3UQJTSvbWMoQIK1_bEqogAf7lFU00Bw3oQAl80pVrkC6G4dfBTHU6wfI51YZfe6rG-X0bXRshcfk0NncjPvdX5qVHhq3qcjXxOyTZb0ALkOKEOHFnQPhs29vQgJGJpeg2LFKHbk3A9wLCRAVxfTsZ9meTjgTASKCKvTAjjUmBAtVuC5qxCOMhMKpjSQg4IHP5SAQb7HwYQkenvtrJCZ_6Pjz_8QRIaKxoAvcHJj_HerRaADDU2cbKkjegY5hFJxmyl2y9oXYMo"/>
+</button>
+<!-- Desktop Navigation (Hidden on Mobile) -->
+<nav class="hidden md:flex items-center gap-lg">
+<a class="font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-low transition-colors px-4 py-2 rounded-full" href="#">Home</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-low transition-colors px-4 py-2 rounded-full" href="#">Log</a>
+<a class="font-label-md text-label-md text-primary font-bold bg-surface-container-low px-4 py-2 rounded-full" href="#">History</a>
+</nav>
+<!-- Brand Logo -->
+<h1 class="font-headline-lg text-headline-lg font-bold text-primary dark:text-primary-fixed md:absolute md:left-1/2 md:-translate-x-1/2">EduTrack</h1>
+<!-- Trailing Icon -->
+<button aria-label="Settings" class="w-10 h-10 flex items-center justify-center rounded-full text-primary dark:text-primary-fixed hover:bg-surface-container-low transition-colors active:scale-95 duration-200">
+<span class="material-symbols-outlined">settings</span>
+</button>
+</div>
+</header>
+<!-- Main Canvas -->
+<main class="px-margin-mobile pt-lg pb-32 max-w-3xl mx-auto flex flex-col gap-lg">
+<!-- Header & Search -->
+<section class="flex flex-col gap-md">
+<h2 class="font-headline-xl text-headline-xl text-primary">Your Journey</h2>
+<div class="relative w-full">
+<div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-outline">search</span>
+</div>
+<input class="w-full bg-surface-container rounded-xl py-3 pl-12 pr-4 font-body-md text-body-md text-on-surface placeholder:text-outline focus:outline-none focus:ring-2 focus:ring-secondary border-none transition-all shadow-[0_2px_10px_0_rgba(11,28,48,0.02)]" placeholder="Search topics, dates..." type="text"/>
+</div>
+</section>
+<!-- Timeline Container -->
+<div class="flex flex-col gap-lg">
+<!-- Date Group: Today -->
+<section class="flex flex-col gap-sm">
+<h3 class="font-label-md text-label-md text-on-surface-variant pl-2">Today, Oct 24</h3>
+<!-- Entry Card 1 -->
+<article class="bg-surface-container-lowest rounded-2xl p-md flex flex-col sm:flex-row sm:items-center justify-between gap-md relative overflow-hidden shadow-[0_4px_20px_0_rgba(21,21,125,0.05)] border border-surface-container-high/50 hover:bg-surface-container-lowest transition-colors cursor-pointer group">
+<div class="w-[4px] h-full absolute left-0 top-0 bg-secondary rounded-r-full group-hover:bg-primary transition-colors"></div>
+<div class="flex flex-col gap-xs pl-2">
+<h4 class="font-headline-md text-headline-md text-on-surface group-hover:text-primary transition-colors">Advanced Machine Learning Algorithms</h4>
+<div class="flex items-center gap-2 font-body-sm text-body-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px]">schedule</span>
+<span>45 mins</span>
+<span class="w-1 h-1 rounded-full bg-outline-variant mx-1"></span>
+<span>Computer Science</span>
+</div>
+</div>
+<div class="flex items-center self-start sm:self-auto">
+<div class="bg-gradient-to-r from-primary to-secondary text-on-primary rounded-full px-3 py-1 flex items-center gap-1 shadow-[0_0_12px_rgba(0,109,248,0.3)]">
+<span class="material-symbols-outlined text-[14px]">auto_awesome</span>
+<span class="font-label-sm text-label-sm">AI Challenge</span>
+</div>
+</div>
+</article>
+<!-- Entry Card 2 -->
+<article class="bg-surface-container-lowest rounded-2xl p-md flex flex-col sm:flex-row sm:items-center justify-between gap-md relative overflow-hidden shadow-[0_4px_20px_0_rgba(21,21,125,0.05)] border border-surface-container-high/50 hover:bg-surface-container-lowest transition-colors cursor-pointer group">
+<div class="w-[4px] h-full absolute left-0 top-0 bg-tertiary rounded-r-full group-hover:bg-primary transition-colors"></div>
+<div class="flex flex-col gap-xs pl-2">
+<h4 class="font-headline-md text-headline-md text-on-surface group-hover:text-primary transition-colors">Modern UI Design Principles</h4>
+<div class="flex items-center gap-2 font-body-sm text-body-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px]">schedule</span>
+<span>1 hr 20 mins</span>
+<span class="w-1 h-1 rounded-full bg-outline-variant mx-1"></span>
+<span>Design</span>
+</div>
+</div>
+</article>
+</section>
+<!-- Date Group: Yesterday -->
+<section class="flex flex-col gap-sm">
+<h3 class="font-label-md text-label-md text-on-surface-variant pl-2">Yesterday, Oct 23</h3>
+<!-- Entry Card 3 -->
+<article class="bg-surface-container-lowest rounded-2xl p-md flex flex-col sm:flex-row sm:items-center justify-between gap-md relative overflow-hidden shadow-[0_4px_20px_0_rgba(21,21,125,0.05)] border border-surface-container-high/50 hover:bg-surface-container-lowest transition-colors cursor-pointer group">
+<div class="w-[4px] h-full absolute left-0 top-0 bg-[#10b981] rounded-r-full group-hover:bg-primary transition-colors"></div>
+<div class="flex flex-col gap-xs pl-2">
+<h4 class="font-headline-md text-headline-md text-on-surface group-hover:text-primary transition-colors">Cellular Biology Fundamentals</h4>
+<div class="flex items-center gap-2 font-body-sm text-body-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px]">schedule</span>
+<span>30 mins</span>
+<span class="w-1 h-1 rounded-full bg-outline-variant mx-1"></span>
+<span>Science</span>
+</div>
+</div>
+<div class="flex items-center self-start sm:self-auto">
+<div class="bg-gradient-to-r from-primary to-secondary text-on-primary rounded-full px-3 py-1 flex items-center gap-1 shadow-[0_0_12px_rgba(0,109,248,0.3)]">
+<span class="material-symbols-outlined text-[14px]">auto_awesome</span>
+<span class="font-label-sm text-label-sm">AI Challenge</span>
+</div>
+</div>
+</article>
+<!-- Entry Card 4 -->
+<article class="bg-surface-container-lowest rounded-2xl p-md flex flex-col sm:flex-row sm:items-center justify-between gap-md relative overflow-hidden shadow-[0_4px_20px_0_rgba(21,21,125,0.05)] border border-surface-container-high/50 hover:bg-surface-container-lowest transition-colors cursor-pointer group">
+<div class="w-[4px] h-full absolute left-0 top-0 bg-[#f59e0b] rounded-r-full group-hover:bg-primary transition-colors"></div>
+<div class="flex flex-col gap-xs pl-2">
+<h4 class="font-headline-md text-headline-md text-on-surface group-hover:text-primary transition-colors">European History: Renaissance</h4>
+<div class="flex items-center gap-2 font-body-sm text-body-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px]">schedule</span>
+<span>45 mins</span>
+<span class="w-1 h-1 rounded-full bg-outline-variant mx-1"></span>
+<span>History</span>
+</div>
+</div>
+</article>
+</section>
+</div>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="bg-surface-container-lowest dark:bg-surface-container-lowest fixed bottom-0 w-full rounded-t-lg z-50 md:hidden shadow-lg border-t-0 shadow-[0_-4px_20px_0_rgba(11,28,48,0.05)]">
+<div class="flex justify-around items-center px-4 py-3 pb-6 w-full">
+<!-- Inactive: Home -->
+<button class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-high transition-all rounded-lg p-1 active:scale-90 duration-150">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-md text-label-md mt-1">Home</span>
+</button>
+<!-- Inactive: Log -->
+<button class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-high transition-all rounded-lg p-1 active:scale-90 duration-150">
+<span class="material-symbols-outlined">edit_note</span>
+<span class="font-label-md text-label-md mt-1">Log</span>
+</button>
+<!-- Active: History -->
+<button class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-full px-4 py-1 hover:bg-surface-container-high transition-all active:scale-90 duration-150">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">history</span>
+<span class="font-label-md text-label-md mt-1">History</span>
+</button>
+</div>
+</nav>
+</body></html>
